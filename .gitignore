@@ -1,1 +1,5 @@
 tools/
+*.secret
+*.key
+.env
+*.env
