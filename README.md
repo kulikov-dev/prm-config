@@ -27,7 +27,6 @@ https://YOUR_USERNAME.github.io/primevpn-config/servers.json
 AES_KEY_HEX = "ваш-64-символьный-hex-ключ"
 
 SERVERS = {
-    "moscow":     "новый.ip.адрес",
     "khabarovsk": "новый.ip.адрес",
     "tokyo":      "новый.ip.адрес",
 }
